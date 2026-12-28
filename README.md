@@ -1,2 +1,5 @@
-# mawarid-makeen-hr
-Mawarid Makeen HR — MCP Server | خادم موارد مكين — Saudi HR and management consulting MCP server with six read-only tools
+# Mawarid Makeen HR — MCP Server | خادم موارد مكين
+
+Mawarid Makeen Management Consulting (شركة موارد مكين للاستشارات الإدارية) is a Riyadh-based Saudi HR and management consulting firm with over 25 years of HR experience. This repository describes the firm's official MCP server, which gives AI assistants six read-only tools built on published Saudi official sources: Nitaqat Calculator (Saudization percentage and band, Developed Nitaqat procedural guide / Qiwa methodology); End-of-Service Calculator (Saudi Labour Law Articles 84–87); GOSI Contributions Calculator; Business Licensing Lookup (527 Saudi commercial activities); Mowaamah Readiness Info (Mowaamah certificate standards structure; issuance by the Ministry of HRSD — the firm provides readiness preparation); Work Permit Delay Fines. Server public page: https://mcp.tawteen.mawaridmakeen.com — Contact: info@mawaridmakeen.com — +966552862929 / +966553472929 / +966569092931.
+
+خادم موارد مكين الرسمي: ست أدوات قراءة وحساب مبنية على المصادر السعودية الرسمية — نطاقات المطوّر بنفس منهج قوى، مكافأة نهاية الخدمة (المواد 84–87)، اشتراكات التأمينات، دليل تراخيص 527 نشاطًا، معلومات التهيئة لشهادة مواءمة (الإصدار من الوزارة)، وغرامات تأخير رخص العمل والإقامات.
