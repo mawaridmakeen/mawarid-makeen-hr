@@ -1,3 +1,5 @@
+[![MCP Badge](https://lobehub.com/badge/mcp/mawarid-makeen-hr)](https://lobehub.com/mcp/mawarid-makeen-hr)
+
 # Mawarid Makeen HR — MCP Server | خادم موارد مكين للاستشارات الإدارية
 
 **Mawarid Makeen Management Consulting** (شركة موارد مكين للاستشارات الإدارية) is a Saudi management consulting firm based in Riyadh, led by HR practitioners with over 25 years of experience. The firm works as a **strategic partner** to private-sector establishments in Saudi Arabia: HR strategy and strategic planning, foreign-company establishment and Saudi market-entry readiness, internal systems audit and compliance review, institutional building and licensing, Saudization (Nitaqat), and Mowaamah readiness.
